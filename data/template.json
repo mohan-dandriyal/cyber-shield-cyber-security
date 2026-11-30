@@ -1,0 +1,638 @@
+{
+  "common": {
+    "globalUI": {
+      "loadingText": "Loading CyberShield...",
+      "notFoundText": "Page Not Found",
+      "homeUrl": "#home"
+    },
+    "Footer": {
+      "logoImage": "/main logo/logo.webp",
+      "logoAlt": "CyberShield",
+      "brandTitle": "CyberShield",
+      "tagline": "Your Digital Defence Partner",
+      "labels": {
+        "home": "{brand} home",
+        "quickLinks": "Quick Links",
+        "navigation": "Footer navigation",
+        "socialMedia": "Social Media",
+        "contact": "Contact Us",
+        "backToTop": "Back to top"
+      },
+      "copyrightText": "Copyright © 2026 CyberShield. All rights reserved. Powered by Lestow",
+      "description": "Protecting businesses, securing digital assets, and building a safer digital future through advanced cybersecurity solutions.",
+      "socialLinks": [
+        {
+          "id": "fs1",
+          "icon": "FaFacebookF",
+          "label": "Facebook",
+          "url": "https://www.facebook.com"
+        },
+        {
+          "id": "fs2",
+          "icon": "FaInstagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com"
+        },
+        {
+          "id": "fs3",
+          "icon": "FaLinkedinIn",
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com"
+        },
+        {
+          "id": "fs4",
+          "icon": "FaYoutube",
+          "label": "YouTube",
+          "url": "https://www.youtube.com"
+        }
+      ],
+      "quickLinks": [
+        {
+          "id": "ql1",
+          "label": "Home",
+          "url": "#home"
+        },
+        {
+          "id": "ql2",
+          "label": "About Us",
+          "url": "#about"
+        },
+        {
+          "id": "ql3",
+          "label": "Our Services",
+          "url": "#services"
+        },
+        {
+          "id": "ql4",
+          "label": "Why Choose Us",
+          "url": "#why-choose-us"
+        },
+        {
+          "id": "ql5",
+          "label": "Testimonials",
+          "url": "#testimonials"
+        },
+        {
+          "id": "ql6",
+          "label": "FAQ",
+          "url": "#faq"
+        },
+        {
+          "id": "ql7",
+          "label": "Contact Us",
+          "url": "#contact"
+        }
+      ],
+      "servicesLinks": [
+        {
+          "id": "sl1",
+          "label": "Penetration Testing",
+          "url": "#services"
+        },
+        {
+          "id": "sl2",
+          "label": "Managed Security",
+          "url": "#services"
+        },
+        {
+          "id": "sl3",
+          "label": "Threat Intelligence",
+          "url": "#services"
+        },
+        {
+          "id": "sl4",
+          "label": "Cloud Security",
+          "url": "#services"
+        },
+        {
+          "id": "sl5",
+          "label": "Network Security",
+          "url": "#services"
+        },
+        {
+          "id": "sl6",
+          "label": "Data Protection",
+          "url": "#services"
+        }
+      ],
+      "contactInfo": {
+        "addressTitle": "Our Office",
+        "phoneTitle": "Call Us",
+        "emailTitle": "Email Us",
+        "address": "123 Main St, New York, NY, USA",
+        "phone": "+1 000000000",
+        "email": "info@xyz.com"
+      }
+    }
+  },
+  "categories": {
+    "WedBliss": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "WedBlissHeader2": {
+              "logo": "/main logo/logo.webp",
+              "logoAlt": "CyberShield",
+              "navigationLabels": {
+                "main": "Main navigation",
+                "mobile": "Mobile navigation",
+                "open": "Open menu",
+                "close": "Close menu"
+              },
+              "navLinks": [
+                {
+                  "id": "nl-home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "nl-about",
+                  "label": "About",
+                  "url": "#about"
+                },
+                {
+                  "id": "nl-services",
+                  "label": "Services",
+                  "url": "#services"
+                },
+                {
+                  "id": "nl-why-choose-us",
+                  "label": "Why Choose Us",
+                  "url": "#why-choose-us"
+                },
+                {
+                  "id": "nl-testimonials",
+                  "label": "Testimonials",
+                  "url": "#testimonials"
+                },
+                {
+                  "id": "nl-faq",
+                  "label": "FAQ",
+                  "url": "#faq"
+                },
+                {
+                  "id": "nl-contact",
+                  "label": "Contact Us",
+                  "url": "#contact"
+                }
+              ],
+              "contactButton": {
+                "text": "Contact Us",
+                "url": "#contact"
+              }
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "WedBlissHero2": {
+              "subtitle": "Advanced Cybersecurity Solutions",
+              "imageAlt": "Dark digital globe with glowing red network connections",
+              "title1": "SECURING YOUR",
+              "title2": "DIGITAL WORLD",
+              "description": "Advanced Cybersecurity Solutions for Businesses.",
+              "image1": "/other/hero-digital-globe.webp",
+              "buttons": [
+                {
+                  "id": "hero-btn-1",
+                  "label": "Get a Free Consultation",
+                  "url": "#contact",
+                  "variant": "primary"
+                },
+                {
+                  "id": "hero-btn-2",
+                  "label": "Our Services",
+                  "url": "#services",
+                  "variant": "secondary"
+                }
+              ]
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "WedBlissAboutUs2": {
+              "subtitle": "ABOUT CYBERSHIELD",
+              "imageMainAlt": "Cybersecurity professionals monitoring digital threats in a security operations center",
+              "imageSmallAlt": "Advanced digital padlock and cybersecurity protection technology",
+              "imageBadge": "Digital Defence",
+              "title1": "Your Trusted Partner In",
+              "title2": "Cybersecurity",
+              "description1": "At CyberShield, we protect businesses from evolving cyber threats with advanced security solutions, intelligent monitoring, and proactive defence strategies.",
+              "description2": "Our mission is to secure your digital infrastructure, safeguard sensitive information, and empower your business to operate confidently in an increasingly connected world.",
+              "stats": [
+                {
+                  "id": "s1",
+                  "number": "24",
+                  "suffix": "/7",
+                  "text": "Security Monitoring",
+                  "icon": "FaShieldAlt"
+                },
+                {
+                  "id": "s2",
+                  "number": "360",
+                  "suffix": "°",
+                  "text": "Digital Protection",
+                  "icon": "FaLock"
+                },
+                {
+                  "id": "s3",
+                  "number": "6",
+                  "suffix": "+",
+                  "text": "Security Solutions",
+                  "icon": "FaRegCheckCircle"
+                }
+              ],
+              "imageMain": "/other/about_big.webp",
+              "imageSmall": "/other/about_small.webp"
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "WedBlissServices2": {
+              "subtitle": "What We Offer",
+              "learnMoreLabel": "Learn More",
+              "learnMoreAriaLabel": "Learn more about {service}",
+              "title1": "OUR",
+              "title2": "SERVICES",
+              "description": "Protecting You From Cyber Threats",
+              "services": [
+                {
+                  "id": "s1",
+                  "title": "Penetration Testing",
+                  "description": "Identifying vulnerabilities before attackers do.",
+                  "image": "/other/service_penetration.webp",
+                  "icon": "FaShieldAlt",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s2",
+                  "title": "Managed Security",
+                  "description": "24/7 monitoring and defense for your business.",
+                  "image": "/other/service_security.webp",
+                  "icon": "FaLock",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s3",
+                  "title": "Threat Intelligence",
+                  "description": "Proactive threat analysis and rapid response.",
+                  "image": "/other/service_threat.webp",
+                  "icon": "FaCrosshairs",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s4",
+                  "title": "Cloud Security",
+                  "description": "Secure your cloud infrastructure, applications and data.",
+                  "image": "/other/service_cloud.webp",
+                  "icon": "FaCloud",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s5",
+                  "title": "Network Security",
+                  "description": "Protect your network from unauthorized access and attacks.",
+                  "image": "/other/service_network.webp",
+                  "icon": "FaNetworkWired",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s6",
+                  "title": "Data Protection",
+                  "description": "Safeguard sensitive information against breaches and data loss.",
+                  "image": "/other/service_data.webp",
+                  "icon": "FaDatabase",
+                  "url": "#contact"
+                }
+              ]
+            }
+          }
+        },
+        "WhatWeDo": {
+          "variants": {
+            "WedBlissWhatWeDo2": {
+              "subtitle": "THE CYBERSHIELD ADVANTAGE",
+              "imageAlt": "Central cybersecurity protection shield",
+              "title1": "WHY",
+              "title2": "CHOOSE",
+              "title3": "US?",
+              "description": "Your trusted partner in digital security and business protection.",
+              "image": "/other/why-choose-shield.webp",
+              "features": [
+                {
+                  "id": "p1",
+                  "icon": "FaUserShield",
+                  "title": "Security Expertise",
+                  "description": "Specialized knowledge to protect against evolving cyber threats."
+                },
+                {
+                  "id": "p2",
+                  "icon": "FaLightbulb",
+                  "title": "Innovative Solutions",
+                  "description": "Intelligent technology for proactive digital defence."
+                },
+                {
+                  "id": "p3",
+                  "icon": "FaEye",
+                  "title": "Transparent Operations",
+                  "description": "Clear reporting and complete security visibility."
+                },
+                {
+                  "id": "p4",
+                  "icon": "FaBolt",
+                  "title": "Rapid Threat Response",
+                  "description": "Swift detection and response to emerging cyber threats."
+                },
+                {
+                  "id": "p5",
+                  "icon": "FaDesktop",
+                  "title": "Proactive Monitoring",
+                  "description": "Continuous visibility into potential security risks."
+                },
+                {
+                  "id": "p6",
+                  "icon": "FaShieldAlt",
+                  "title": "Complete Protection",
+                  "description": "Layered security for your digital infrastructure."
+                }
+              ]
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "WedBlissGallery2": {
+              "subtitle": "CYBERSHIELD GALLERY",
+              "title1": "Cybersecurity",
+              "title2": "In Focus",
+              "description": "Explore the tools and practices that help protect digital infrastructure.",
+              "images": [
+                {
+                  "id": "gal1",
+                  "image": "/other/gallery_1.webp",
+                  "alt": "Security operations and monitoring"
+                },
+                {
+                  "id": "gal2",
+                  "image": "/other/gallery_2.webp",
+                  "alt": "Network security"
+                },
+                {
+                  "id": "gal3",
+                  "image": "/other/gallery_3.webp",
+                  "alt": "Data protection"
+                },
+                {
+                  "id": "gal4",
+                  "image": "/other/gallery_4.webp",
+                  "alt": "Cloud infrastructure security"
+                },
+                {
+                  "id": "gal5",
+                  "image": "/other/gallery_5.webp",
+                  "alt": "Threat analysis"
+                },
+                {
+                  "id": "gal6",
+                  "image": "/other/gallery_6.webp",
+                  "alt": "Incident response"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "WedBlissTestimonials2": {
+              "subtitle": "CLIENT TRUST & EXPERIENCES",
+              "previousLabel": "Previous testimonial",
+              "nextLabel": "Next testimonial",
+              "ratingLabel": "{rating} out of {max} stars",
+              "quoteFormat": "“{quote}”",
+              "title1": "WHAT OUR CLIENTS",
+              "title2": "SAY ABOUT US",
+              "description": "Discover how our cybersecurity solutions help businesses protect their digital assets and operate with confidence.",
+              "testimonials": [
+                {
+                  "id": "t1",
+                  "name": "James Anderson",
+                  "location": "IT Director",
+                  "quote": "CyberShield helped us identify critical vulnerabilities and strengthen our security infrastructure. Their professional approach and proactive support made a significant difference.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial-1.jpg"
+                },
+                {
+                  "id": "t2",
+                  "name": "Sarah Mitchell",
+                  "location": "Chief Technology Officer",
+                  "quote": "Their managed security solutions provide the visibility and confidence we need. The team is responsive, knowledgeable, and committed to protecting our digital operations.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial-2.jpg"
+                },
+                {
+                  "id": "t3",
+                  "name": "Rahul Sharma",
+                  "location": "Business Director",
+                  "quote": "From security assessments to threat monitoring, their solutions helped us build a stronger digital defence strategy and improve our overall security posture.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial-3.jpg"
+                },
+                {
+                  "id": "t4",
+                  "name": "Michael Roberts",
+                  "location": "Network Administrator",
+                  "quote": "The team demonstrated excellent technical expertise in securing our network infrastructure. Their recommendations were practical, effective, and easy to implement.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial-4.jpg"
+                },
+                {
+                  "id": "t5",
+                  "name": "Priya Mehta",
+                  "location": "Operations Manager",
+                  "quote": "Their proactive monitoring and transparent communication helped us better understand our security risks and protect sensitive business information.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial-5.jpg"
+                },
+                {
+                  "id": "t6",
+                  "name": "David Wilson",
+                  "location": "Security Consultant",
+                  "quote": "CyberShield combines innovative technology with a professional approach. Their attention to detail and security expertise make them a valuable technology partner.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial-6.jpg"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "WedBlissFaq2": {
+              "subtitle": "YOUR QUESTIONS, OUR ANSWERS",
+              "imageAlt": "Cybersecurity shield with a digital question mark",
+              "contactPrompt": {
+                "title": "Still Have Questions?",
+                "description": "Connect with our cybersecurity experts.",
+                "url": "#contact"
+              },
+              "title1": "FREQUENTLY ASKED",
+              "title2": "QUESTIONS",
+              "description": "Everything you need to know about our cybersecurity services and protecting your digital infrastructure.",
+              "image": "/other/faq-shield.webp",
+              "faqs": [
+                {
+                  "id": "faq1",
+                  "question": "What cybersecurity services do you provide?",
+                  "answer": "We provide penetration testing, managed security, threat intelligence, cloud security, network security, and data protection solutions tailored to your business requirements."
+                },
+                {
+                  "id": "faq2",
+                  "question": "Why is cybersecurity important for my business?",
+                  "answer": "Cybersecurity helps protect sensitive information, prevent financial losses, reduce operational disruptions, and maintain customer trust against evolving digital threats."
+                },
+                {
+                  "id": "faq3",
+                  "question": "How do you identify security vulnerabilities?",
+                  "answer": "We use security assessments, vulnerability scanning, and penetration testing to identify weaknesses and recommend appropriate measures to strengthen your digital infrastructure."
+                },
+                {
+                  "id": "faq4",
+                  "question": "Do you offer continuous security monitoring?",
+                  "answer": "Our managed security solutions can include continuous monitoring, threat detection, security alerts, and incident response support based on your selected service plan."
+                },
+                {
+                  "id": "faq5",
+                  "question": "Can you protect cloud-based infrastructure?",
+                  "answer": "Our cloud security solutions help protect cloud environments, applications, and sensitive data through access controls, security assessments, and threat monitoring."
+                },
+                {
+                  "id": "faq6",
+                  "question": "How can I get started with your services?",
+                  "answer": "Contact our cybersecurity experts for an initial consultation. We will discuss your security requirements and recommend solutions aligned with your business needs."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "WedBlissContact2": {
+              "subtitle": "CONNECT WITH OUR SECURITY EXPERTS",
+              "title1": "LET'S SECURE YOUR",
+              "title2": "DIGITAL FUTURE",
+              "description": "Protect your business from evolving cyber threats. Connect with our experts to discover the right cybersecurity solutions.",
+              "contactInfo": {
+                "phoneTitle": "Call Our Experts",
+                "phone": "+1 000000000",
+                "emailTitle": "Email Us",
+                "email": "info@xyz.com",
+                "addressTitle": "Our Headquarters",
+                "address": "123 Main St,\nNew York, NY, USA"
+              },
+              "form": {
+                "title": "Get A Free Consultation",
+                "description": "Share your security requirements with our experts and take the first step towards a safer digital future.",
+                "fields": [
+                  {
+                    "id": "cf1",
+                    "name": "fullName",
+                    "label": "Full Name",
+                    "placeholder": "Enter your full name",
+                    "type": "text",
+                    "icon": "UserRound",
+                    "required": true,
+                    "autoComplete": "name"
+                  },
+                  {
+                    "id": "cf3",
+                    "name": "contact",
+                    "label": "Contact Number",
+                    "placeholder": "Phone number",
+                    "type": "tel",
+                    "icon": "Phone",
+                    "required": true,
+                    "autoComplete": "tel"
+                  },
+                  {
+                    "id": "cf2",
+                    "name": "email",
+                    "label": "Email Address",
+                    "placeholder": "Enter your email address",
+                    "type": "email",
+                    "icon": "Mail",
+                    "required": true,
+                    "autoComplete": "email"
+                  },
+                  {
+                    "id": "cf4",
+                    "name": "message",
+                    "label": "Message",
+                    "placeholder": "Tell us about your security requirements...",
+                    "type": "textarea",
+                    "icon": "MessageSquare",
+                    "required": true,
+                    "rows": 4
+                  }
+                ],
+                "buttonText": "Request Consultation",
+                "loadingText": "Submitting...",
+                "requiredIndicator": "*",
+                "requiredFieldsMessage": "Please complete all required fields.",
+                "invalidContactMessage": "Please enter a valid contact number.",
+                "successMessage": "Thank you! Your enquiry has been submitted successfully.",
+                "errorMessage": "Unable to submit your enquiry. Please try again.",
+                "privacyText": "Please do not include passwords or sensitive information."
+              }
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "shared": {
+          "Header": "WedBlissHeader2",
+          "Footer": "WedBlissFooter2"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "HeroSection",
+                "component": "WedBlissHero2"
+              },
+              {
+                "key": "AboutUs",
+                "component": "WedBlissAboutUs2"
+              },
+              {
+                "key": "Services",
+                "component": "WedBlissServices2"
+              },
+              {
+                "key": "WhatWeDo",
+                "component": "WedBlissWhatWeDo2"
+              },
+              {
+                "key": "Gallery",
+                "component": "WedBlissGallery2"
+              },
+              {
+                "key": "Testimonials",
+                "component": "WedBlissTestimonials2"
+              },
+              {
+                "key": "Faq",
+                "component": "WedBlissFaq2"
+              },
+              {
+                "key": "Contact",
+                "component": "WedBlissContact2"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
