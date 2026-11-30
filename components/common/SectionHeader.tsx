@@ -23,7 +23,7 @@ export default function SectionHeader({
   return (
     <Heading
       id={id}
-      className={`font-heading font-bold uppercase ${as === "h1" ? "text-[clamp(2rem,4.5vw,2.875rem)]" : "text-[clamp(1.625rem,3vw,2.125rem)]"} ${className}`}
+      className={`font-heading font-bold uppercase ${as === "h1" ? "text-[clamp(2rem,4.5vw,2.875rem)]" : "text-[clamp(1.525rem,3vw,2.125rem)]"} ${className}`}
       {...(variants ? { variants } : {})}
     >
       {children}

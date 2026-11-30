@@ -24,7 +24,7 @@ export default function TestimonialsSection() {
     <section
       id="testimonials"
       aria-labelledby="testimonials-title"
-      className="relative isolate overflow-hidden bg-dark py-16 text-white lg:py-18"
+      className="relative isolate overflow-hidden bg-surface py-16 text-ink lg:py-18"
     >
       <CircuitBackground />
 
@@ -55,7 +55,7 @@ export default function TestimonialsSection() {
 
           <div className="mx-auto mt-4 h-0.5 w-20 bg-linear-to-r from-transparent via-primary to-transparent" />
 
-          <p className="mx-auto mt-5 max-w-[600px] text-sm leading-relaxed text-white/65 sm:text-base">
+          <p className="mx-auto mt-5 max-w-[600px] text-sm leading-relaxed text-muted sm:text-base">
             {description}
           </p>
         </motion.div>

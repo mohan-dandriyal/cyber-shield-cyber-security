@@ -104,7 +104,7 @@ const particles = Array.from(
 );
 
 const headingClass =
-    "font-heading text-xl font-bold uppercase text-white";
+    "font-heading text-xl font-bold uppercase text-ink";
 
 const headingLineClass =
     "mt-3 mb-6 h-0.5 w-12 bg-linear-to-r from-primary to-transparent";
@@ -157,7 +157,7 @@ export default function aFooter() {
     ];
 
     return (
-        <footer className="relative isolate overflow-hidden border-t border-primary/30 bg-[#070709] text-white">
+        <footer className="relative isolate overflow-hidden border-t border-primary/30 bg-surface text-ink">
 
             {/* =========================================
           ANIMATED CYBERSECURITY BACKGROUND
@@ -167,7 +167,7 @@ export default function aFooter() {
                 className="pointer-events-none absolute inset-0 -z-10 overflow-hidden"
             >
                 {/* Base Background */}
-                <div className="absolute inset-0 bg-[#070709]" />
+                <div className="absolute inset-0 bg-surface" />
 
                 {/* Digital Grid Background */}
                 <div
@@ -426,7 +426,7 @@ export default function aFooter() {
                 )}
 
                 {/* Overlay For Content Readability */}
-                <div className="absolute inset-0 bg-linear-to-b from-[#070709]/70 via-[#070709]/40 to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-b from-surface/70 via-surface/40 to-transparent" />
 
                 {/* Top Animated Neon Border */}
                 <div className="absolute inset-x-0 top-0 h-px overflow-hidden bg-primary/25">
@@ -476,7 +476,7 @@ export default function aFooter() {
                             <BrandLogo src={logoImage} alt={logoAlt} />
                         </a>
 
-                        <p className="max-w-[320px] text-sm leading-[1.9] text-white/65">
+                        <p className="max-w-[320px] text-sm leading-[1.9] text-muted">
                             {description}
                         </p>
 
@@ -498,7 +498,7 @@ export default function aFooter() {
                                 className="size-2 rounded-full bg-primary shadow-[0_0_10px_#ff0000]"
                             />
 
-                            <span className="text-xs font-medium tracking-wide text-white/70">
+                            <span className="text-xs font-medium tracking-wide text-muted">
                                 {tagline}
                             </span>
                         </div>
@@ -531,7 +531,7 @@ export default function aFooter() {
                                             transition={{
                                                 duration: 0.25,
                                             }}
-                                            className="group flex items-center gap-2 text-sm leading-relaxed text-white/65 transition-colors duration-300 hover:text-primary"
+                                            className="group flex items-center gap-2 text-sm leading-relaxed text-muted transition-colors duration-300 hover:text-primary"
                                         >
                                             <ChevronRight
                                                 size={15}
@@ -583,7 +583,7 @@ export default function aFooter() {
                                                     ? undefined
                                                     : { scale: 0.97 }
                                             }
-                                            className="group flex w-fit items-center gap-3 text-sm text-white/65 transition-colors duration-300 hover:text-white"
+                                            className="group flex w-fit items-center gap-3 text-sm text-muted transition-colors duration-300 hover:text-ink"
                                         >
                                             {/* Social Icon */}
                                             <span className="relative grid size-10 shrink-0 place-items-center overflow-hidden rounded-md border border-primary/30 bg-primary/10 text-primary transition-all duration-300 group-hover:border-primary group-hover:bg-primary group-hover:text-white group-hover:shadow-[0_0_18px_#ff000040]">
@@ -651,19 +651,19 @@ export default function aFooter() {
 
                                         {/* Contact Information */}
                                         <div className="min-w-0">
-                                            <h4 className="mb-1 text-sm font-semibold text-white">
+                                            <h4 className="mb-1 text-sm font-semibold text-ink">
                                                 {item.title}
                                             </h4>
 
                                             {item.href ? (
                                                 <a
                                                     href={item.href}
-                                                    className="block break-all text-sm leading-relaxed text-white/60 transition-colors duration-300 hover:text-primary"
+                                                    className="block break-all text-sm leading-relaxed text-muted transition-colors duration-300 hover:text-primary"
                                                 >
                                                     {item.value}
                                                 </a>
                                             ) : (
-                                                <p className="text-sm leading-relaxed whitespace-pre-line text-white/60">
+                                                <p className="text-sm leading-relaxed whitespace-pre-line text-muted">
                                                     {item.value}
                                                 </p>
                                             )}
@@ -748,7 +748,7 @@ export default function aFooter() {
                             repeat: Infinity,
                             ease: "easeInOut",
                         }}
-                        className="relative grid size-14 shrink-0 place-items-center rounded-xl border border-primary/40 bg-[#1a080b]"
+                        className="relative grid size-14 shrink-0 place-items-center rounded-xl border border-primary/40 bg-tint"
                     >
                         <motion.span
                             animate={
@@ -823,11 +823,11 @@ export default function aFooter() {
             {/* =========================================
           BOTTOM COPYRIGHT SECTION
       ========================================== */}
-            <div className="relative border-t border-primary/20 bg-black/60">
+            <div className="relative border-t border-primary/20 bg-panel">
                 <Container className="flex flex-col items-center justify-between gap-4 py-5 sm:flex-row">
 
                     {/* Copyright Text */}
-                    <p className="text-center text-xs leading-relaxed text-white/50 sm:text-left sm:text-sm">
+                    <p className="text-center text-xs leading-relaxed text-muted sm:text-left sm:text-sm">
                         {copyrightText}
                     </p>
 

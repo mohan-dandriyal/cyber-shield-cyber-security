@@ -16,7 +16,7 @@ import { TestimonialData } from "@/types/template.type";
 
 const MAX_RATING = 5;
 const navigationButtonClass =
-  "grid size-11 place-items-center rounded-full border border-primary/50 bg-[#111113] text-white transition-colors hover:bg-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary";
+  "grid size-11 place-items-center rounded-full border border-primary/50 bg-surface text-ink transition-colors hover:bg-primary hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary";
 
 export default function TestimonialCarousel() {
   const { testimonials, previousLabel, nextLabel, ratingLabel, quoteFormat } =
@@ -75,8 +75,8 @@ export default function TestimonialCarousel() {
               <article
                 className={`group relative isolate flex min-h-[340px] w-full flex-col overflow-hidden rounded-xl border p-6 motion-safe:transition-all motion-safe:duration-700 motion-safe:ease-in-out lg:p-8 ${
                   isActive
-                    ? "scale-100 border-primary bg-[#16090b] opacity-100 shadow-[0_0_40px_#ff000018]"
-                    : "scale-[0.92] border-white/10 bg-[#111113] opacity-50 hover:opacity-80"
+                    ? "scale-100 border-primary bg-tint opacity-100 shadow-[0_0_40px_#ff000018]"
+                    : "scale-[0.92] border-line bg-surface opacity-80 hover:opacity-100"
                 }`}
               >
                 {/* Active Card Glow */}
@@ -118,15 +118,15 @@ export default function TestimonialCarousel() {
                       aria-hidden="true"
                       className={
                         i < client.rating
-                          ? "fill-[#ff3030] text-[#ff3030]"
-                          : "text-white/20"
+                          ? "fill-[#ff3030] text-primary"
+                          : "text-line"
                       }
                     />
                   ))}
                 </div>
 
                 {/* Review */}
-                <blockquote className="mb-7 flex-1 text-base leading-[1.85] text-white/80">
+                <blockquote className="mb-7 flex-1 text-base leading-[1.85] text-muted">
                   {quoteFormat.replace("{quote}", () => client.quote)}
                 </blockquote>
 
@@ -149,7 +149,7 @@ export default function TestimonialCarousel() {
                   </div>
 
                   <div className="min-w-0">
-                    <h3 className="font-heading text-xl font-bold text-white">
+                    <h3 className="font-heading text-xl font-bold text-ink">
                       {client.name}
                     </h3>
 
@@ -181,7 +181,7 @@ export default function TestimonialCarousel() {
               className={`block h-1.5 rounded-full motion-safe:transition-all motion-safe:duration-500 ${
                 activeIndex === index
                   ? "w-7 bg-primary shadow-[0_0_10px_#ff000060]"
-                  : "w-1.5 bg-white/20"
+                  : "w-1.5 bg-line"
               }`}
             />
           ))}

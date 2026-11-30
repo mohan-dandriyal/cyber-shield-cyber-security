@@ -5,12 +5,20 @@
   --color-secondary: #990000;
   --color-dark: #050505;
   --color-light: #ffffff;
+  --color-canvas: #050505;
+  --color-surface: #101012;
+  --color-panel: #171719;
+  --color-tint: #260e13;
+  --color-ink: #ffffff;
+  --color-muted: #b7acb0;
+  --color-line: #383135;
 
   --font-heading: var(--font-rajdhani);
   --font-body: var(--font-inter);
 }
 
 html {
+  color-scheme: dark;
   scroll-behavior: smooth;
   scroll-padding-top: 85px;
 }
@@ -24,8 +32,8 @@ html {
 }
 
 body {
-  background: #050505;
-  color: #ffffff;
+  background: var(--color-canvas);
+  color: var(--color-ink);
   font-family: var(--font-inter), sans-serif;
 }
 

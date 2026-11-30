@@ -77,7 +77,7 @@ export default function FaqSection() {
     <section
       id="faq"
       aria-labelledby="faq-title"
-      className="relative isolate overflow-hidden bg-dark py-16 text-white lg:py-18"
+      className="relative isolate overflow-hidden bg-canvas py-16 text-ink lg:py-18"
     >
       <CircuitBackground />
 
@@ -118,7 +118,7 @@ export default function FaqSection() {
               className="leading-tight"
             >
               {title1}{" "}
-              <span className="bg-linear-to-b from-[#ff4040] to-[#b90000] bg-clip-text text-transparent">
+              <span className="bg-linear-to-b from-primary to-[#b90000] bg-clip-text text-transparent">
                 {title2}
               </span>
             </SectionHeader>
@@ -135,7 +135,7 @@ export default function FaqSection() {
             className="mx-auto mt-4 h-0.5 w-16 bg-primary shadow-[0_0_12px_#ff000050]"
           />
 
-          <p className="mx-auto mt-5 max-w-[650px] text-sm leading-relaxed text-white/65 sm:text-base">
+          <p className="mx-auto mt-5 max-w-[650px] text-sm leading-relaxed text-muted sm:text-base">
             {description}
           </p>
         </motion.div>
@@ -240,7 +240,7 @@ export default function FaqSection() {
             {/* Contact Support Card */}
             <a
               href={contactPrompt.url}
-              className="group relative mt-4 flex items-center gap-4 overflow-hidden rounded-lg border border-primary/30 bg-linear-to-r from-[#22090c] to-[#101012] p-4 transition-[border-color,box-shadow] duration-300 hover:border-primary hover:shadow-[0_0_25px_#ff000020] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:p-5"
+              className="group relative mt-4 flex items-center gap-4 overflow-hidden rounded-lg border border-primary/30 bg-linear-to-r from-tint to-surface p-4 transition-[border-color,box-shadow] duration-300 hover:border-primary hover:shadow-[0_0_25px_#ff000020] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:p-5"
             >
               <div className="grid size-13 shrink-0 place-items-center rounded-lg border border-primary/40 bg-primary/10">
                 <Headset
@@ -256,7 +256,7 @@ export default function FaqSection() {
                   {contactPrompt.title}
                 </h3>
 
-                <p className="mt-1 text-xs leading-relaxed text-white/60 sm:text-sm">
+                <p className="mt-1 text-xs leading-relaxed text-muted sm:text-sm">
                   {contactPrompt.description}
                 </p>
               </div>
@@ -286,8 +286,8 @@ export default function FaqSection() {
                   variants={itemVariants}
                   className={`group relative isolate overflow-hidden rounded-lg border transition-[border-color,background-color,box-shadow] duration-500 ${
                     isActive
-                      ? "border-primary/80 bg-[#19090c] shadow-[0_0_20px_#ff000012]"
-                      : "border-white/10 bg-[#111113] hover:border-primary/40"
+                      ? "border-primary/80 bg-tint shadow-[0_0_20px_#ff000012]"
+                      : "border-line bg-surface hover:border-primary/40"
                   }`}
                 >
                   {/* Active Left Border */}
@@ -328,8 +328,8 @@ export default function FaqSection() {
                       <span
                         className={`flex-1 text-sm leading-relaxed font-semibold transition-colors duration-300 sm:text-base ${
                           isActive
-                            ? "text-white"
-                            : "text-white/80 group-hover:text-white"
+                            ? "text-ink"
+                            : "text-muted group-hover:text-ink"
                         }`}
                       >
                         {faq.question}
@@ -341,7 +341,7 @@ export default function FaqSection() {
                         className={`relative grid size-9 shrink-0 place-items-center rounded-md border transition-all duration-300 ${
                           isActive
                             ? "border-primary bg-primary text-white shadow-[0_0_12px_#ff000030]"
-                            : "border-white/10 bg-white/5 text-white/70 group-hover:border-primary/50"
+                            : "border-line bg-panel text-muted group-hover:border-primary/50"
                         }`}
                       >
                         <motion.span
@@ -402,7 +402,7 @@ export default function FaqSection() {
                             />
 
                             {/* Answer Text */}
-                            <p className="text-sm leading-[1.85] text-white/65">
+                            <p className="text-sm leading-[1.85] text-muted">
                               {faq.answer}
                             </p>
                           </div>

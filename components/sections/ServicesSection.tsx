@@ -214,7 +214,7 @@ function ServiceCard({
           duration: 0.35,
           ease: EASE,
         }}
-        className="group relative isolate flex h-full min-w-0 flex-col overflow-hidden rounded-xl border border-primary/20 bg-linear-to-br from-[#171719] via-[#101012] to-[#080809] p-6 shadow-[0_8px_30px_#00000030] transition-[border-color,box-shadow] duration-500 hover:border-primary/80 hover:shadow-[0_10px_35px_#ff000018] focus-within:border-primary/80 lg:p-8"
+        className="group relative isolate flex h-full min-w-0 flex-col overflow-hidden rounded-xl border border-primary/20 bg-linear-to-br from-surface via-surface to-panel p-6 shadow-[0_8px_30px_#32141d14] transition-[border-color,box-shadow] duration-500 hover:border-primary/80 hover:shadow-[0_10px_35px_#ff000018] focus-within:border-primary/80 lg:p-8"
       >
         {/* =====================================
             MOUSE RESPONSIVE SPOTLIGHT
@@ -387,7 +387,7 @@ function ServiceCard({
             {/* Dynamic Service Icon */}
             <Icon
               aria-hidden="true"
-              className="relative z-10 size-7 text-[#ff4545] drop-shadow-[0_0_8px_#ff000060] motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-115 lg:size-8"
+              className="relative z-10 size-7 text-primary drop-shadow-[0_0_8px_#ff000060] motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-115 lg:size-8"
             />
           </motion.div>
 
@@ -416,7 +416,7 @@ function ServiceCard({
             SERVICE CONTENT
         ====================================== */}
 
-        <h3 className="font-heading text-lg leading-tight font-bold tracking-wide text-white uppercase transition-colors duration-300 group-hover:text-[#ff4545] sm:text-xl">
+        <h3 className="font-heading text-lg leading-tight font-bold tracking-wide text-ink uppercase transition-colors duration-300 group-hover:text-primary sm:text-xl">
           {service.title}
         </h3>
 
@@ -429,7 +429,7 @@ function ServiceCard({
         </div>
 
         {/* Dynamic Description */}
-        <p className="mb-7 flex-1 text-sm leading-[1.85] text-white/65 sm:text-base">
+        <p className="mb-7 flex-1 text-sm leading-[1.85] text-muted sm:text-base">
           {service.description}
         </p>
 
@@ -437,7 +437,7 @@ function ServiceCard({
             LEARN MORE LINK
         ====================================== */}
 
-        <div className="relative border-t border-white/10 pt-5">
+        <div className="relative border-t border-line pt-5">
           {/* Animated Divider */}
           <span
             aria-hidden="true"
@@ -452,9 +452,9 @@ function ServiceCard({
                 ? undefined
                 : { scale: 0.98 }
             }
-            className="group/link flex w-full items-center justify-between gap-4 rounded-sm text-sm font-semibold tracking-wider text-[#ff4545] uppercase focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            className="group/link flex w-full items-center justify-between gap-4 rounded-sm text-sm font-semibold tracking-wider text-primary uppercase focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
           >
-            <span className="transition-colors duration-300 group-hover/link:text-white">
+            <span className="transition-colors duration-300 group-hover/link:text-ink">
               {ServicesData.learnMoreLabel}
             </span>
 
@@ -538,7 +538,7 @@ export default function ServicesSection() {
     <section
       id="services"
       aria-labelledby="services-title"
-      className="relative isolate overflow-hidden bg-dark py-16 text-white lg:py-18"
+      className="relative isolate overflow-hidden bg-surface py-16 text-ink lg:py-18"
     >
       {/* =====================================
           ANIMATED SECTION BACKGROUND
@@ -732,7 +732,7 @@ export default function ServicesSection() {
               aria-hidden="true"
             />
 
-            <span className="text-[10px] font-semibold tracking-[0.2em] text-[#ff4545] uppercase sm:text-xs">
+            <span className="text-[10px] font-semibold tracking-[0.2em] text-primary uppercase sm:text-xs">
               {subtitle}
             </span>
           </motion.div>
@@ -763,7 +763,7 @@ export default function ServicesSection() {
             >
               {title1}{" "}
 
-              <span className="bg-linear-to-b from-[#ff4545] to-[#c00000] bg-clip-text text-transparent">
+              <span className="bg-linear-to-b from-primary to-[#c00000] bg-clip-text text-transparent">
                 {title2}
               </span>
             </SectionHeader>
@@ -787,7 +787,7 @@ export default function ServicesSection() {
           {/* Section Description */}
           <motion.p
             variants={headingVariants}
-            className="mx-auto mt-4 max-w-[650px] text-sm leading-relaxed text-white/65 sm:text-base"
+            className="mx-auto mt-4 max-w-[650px] text-sm leading-relaxed text-muted sm:text-base"
           >
             {description}
           </motion.p>

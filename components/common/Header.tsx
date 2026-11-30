@@ -357,10 +357,10 @@ export default function Header() {
         duration: reduceMotion ? 0 : 0.8,
         ease: EASE,
       }}
-      className={`sticky top-0 z-50 isolate border-b text-white backdrop-blur-xl transition-[background-color,border-color,box-shadow] duration-500 ${
+      className={`sticky top-0 z-50 isolate border-b text-ink backdrop-blur-xl transition-[background-color,border-color,box-shadow] duration-500 ${
         scrolled
-          ? "border-primary/30 bg-[#070709]/95 shadow-[0_8px_35px_#0009]"
-          : "border-white/10 bg-[#0b0b0d]/95"
+          ? "border-primary/30 bg-surface/95 shadow-[0_8px_35px_#32141d14]"
+          : "border-line bg-surface/95"
       }`}
     >
       {/* =====================================
@@ -502,8 +502,8 @@ export default function Header() {
                   }
                   className={`group relative py-3 text-sm font-medium transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary ${
                     isActive
-                      ? "text-[#ff3030]"
-                      : "text-white/75 hover:text-white"
+                      ? "text-primary"
+                      : "text-muted hover:text-ink"
                   }`}
                 >
                   <span className="relative z-10">
@@ -591,7 +591,7 @@ export default function Header() {
             }
             className={`${contactClass} ${
               active === contactButton.url
-                ? "ring-1 ring-primary ring-offset-4 ring-offset-[#09090b]"
+                ? "ring-1 ring-primary ring-offset-4 ring-offset-surface"
                 : ""
             }`}
           >
@@ -636,7 +636,7 @@ export default function Header() {
               ? undefined
               : { scale: 0.92 }
           }
-          className="group relative grid size-11 shrink-0 cursor-pointer place-items-center overflow-hidden rounded-xl border border-primary/35 bg-linear-to-br from-[#251014] to-[#101012] text-white shadow-[0_0_15px_#ff000015] transition-colors hover:border-primary/70 focus-visible:outline-2 focus-visible:outline-primary xl:hidden"
+          className="group relative grid size-11 shrink-0 cursor-pointer place-items-center overflow-hidden rounded-xl border border-primary/35 bg-linear-to-br from-tint to-surface text-ink shadow-[0_0_15px_#ff000015] transition-colors hover:border-primary/70 focus-visible:outline-2 focus-visible:outline-primary xl:hidden"
         >
           {/* Technology Corners */}
           <span
@@ -663,7 +663,7 @@ export default function Header() {
               transition={{
                 duration: reduceMotion ? 0 : 0.25,
               }}
-              className="h-0.5 rounded-full bg-white"
+              className="h-0.5 rounded-full bg-primary"
             />
 
             <motion.span
@@ -686,7 +686,7 @@ export default function Header() {
               transition={{
                 duration: reduceMotion ? 0 : 0.25,
               }}
-              className="h-0.5 rounded-full bg-white"
+              className="h-0.5 rounded-full bg-primary"
             />
           </div>
         </motion.button>
@@ -704,7 +704,7 @@ export default function Header() {
           event.preventDefault();
           setMenuOpen(false);
         }}
-        className="fixed inset-0 m-0 h-dvh max-h-none w-full max-w-none overflow-hidden border-0 bg-transparent p-0 text-white backdrop:bg-transparent"
+        className="fixed inset-0 m-0 h-dvh max-h-none w-full max-w-none overflow-hidden border-0 bg-transparent p-0 text-ink backdrop:bg-transparent"
       >
         <AnimatePresence onExitComplete={handleDrawerExit}>
 
@@ -748,7 +748,7 @@ export default function Header() {
                 duration: reduceMotion ? 0 : 0.45,
                 ease: EASE,
               }}
-              className="absolute inset-y-0 right-0 isolate flex h-full w-[88%] max-w-[390px] flex-col overflow-hidden rounded-l-2xl border-l border-primary/40 bg-[#0c0c0e] shadow-[-20px_0_80px_#000b]"
+              className="absolute inset-y-0 right-0 isolate flex h-full w-[88%] max-w-[390px] flex-col overflow-hidden rounded-l-2xl border-l border-primary/40 bg-surface shadow-[-20px_0_80px_#32141d30]"
             >
               {/* =================================
                   ANIMATED DRAWER BACKGROUND
@@ -872,7 +872,7 @@ export default function Header() {
                   MOBILE DRAWER HEADER
               ================================== */}
 
-              <div className="relative flex shrink-0 items-center justify-between gap-3 border-b border-white/10 px-4 pb-5 pt-[max(1.25rem,env(safe-area-inset-top))] sm:px-6">
+              <div className="relative flex shrink-0 items-center justify-between gap-3 border-b border-line px-4 pb-5 pt-[max(1.25rem,env(safe-area-inset-top))] sm:px-6">
 
                 {/* Drawer Logo */}
                 <a
@@ -903,7 +903,7 @@ export default function Header() {
                       ? undefined
                       : { scale: 0.9 }
                   }
-                  className="group relative grid size-11 shrink-0 cursor-pointer place-items-center rounded-xl border border-primary/35 bg-primary/10 text-[#ff4545] transition-colors hover:border-primary hover:bg-primary/20 focus-visible:outline-2 focus-visible:outline-primary"
+                  className="group relative grid size-11 shrink-0 cursor-pointer place-items-center rounded-xl border border-primary/35 bg-primary/10 text-primary transition-colors hover:border-primary hover:bg-primary/20 focus-visible:outline-2 focus-visible:outline-primary"
                 >
                   <X
                     size={23}
@@ -965,7 +965,7 @@ export default function Header() {
                       className="size-1.5 rotate-45 bg-primary shadow-[0_0_10px_#ff0000]"
                     />
 
-                    <span className="text-[11px] font-semibold tracking-[0.22em] text-[#ff4545] uppercase">
+                    <span className="text-[11px] font-semibold tracking-[0.22em] text-primary uppercase">
                       {navigationLabels.mobile}
                     </span>
                   </div>
@@ -1012,8 +1012,8 @@ export default function Header() {
                         }
                         className={`group relative isolate flex min-h-[55px] items-center gap-3 overflow-hidden rounded-xl border px-3 py-3 transition-[background-color,border-color,color] duration-300 focus-visible:outline-2 focus-visible:outline-primary sm:px-4 ${
                           isActive
-                            ? "border-primary/50 bg-primary/10 text-white shadow-[0_0_15px_#ff000010]"
-                            : "border-white/[0.07] bg-white/[0.025] text-white/75 hover:border-primary/30 hover:bg-primary/5 hover:text-white"
+                            ? "border-primary/50 bg-primary/10 text-ink shadow-[0_0_15px_#ff000010]"
+                            : "border-line bg-panel/50 text-muted hover:border-primary/30 hover:bg-primary/5 hover:text-ink"
                         }`}
                       >
                         {/* Active Background */}
@@ -1039,7 +1039,7 @@ export default function Header() {
                           className={`h-5 w-0.5 shrink-0 rounded-full ${
                             isActive
                               ? "bg-[#ff3030] shadow-[0_0_10px_#ff0000]"
-                              : "bg-white/10"
+                              : "bg-line"
                           }`}
                         />
 
@@ -1053,8 +1053,8 @@ export default function Header() {
                           aria-hidden="true"
                           className={`grid size-8 shrink-0 place-items-center rounded-lg border transition-colors duration-300 ${
                             isActive
-                              ? "border-primary/30 bg-primary/10 text-[#ff4545]"
-                              : "border-white/5 bg-white/[0.025] text-white/35 group-hover:border-primary/20 group-hover:text-primary"
+                              ? "border-primary/30 bg-primary/10 text-primary"
+                              : "border-line bg-panel/50 text-muted group-hover:border-primary/20 group-hover:text-primary"
                           }`}
                         >
                           {isActive ? (
@@ -1102,7 +1102,7 @@ export default function Header() {
                   delay: reduceMotion ? 0 : 0.3,
                   ease: EASE,
                 }}
-                className="relative shrink-0 border-t border-white/10 bg-[#101012]/95 px-4 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:px-6"
+                className="relative shrink-0 border-t border-line bg-surface/95 px-4 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:px-6"
               >
                 {/* Full Width Contact Button */}
                 <motion.a
@@ -1163,7 +1163,7 @@ export default function Header() {
                     className="shrink-0 text-primary"
                   />
 
-                  <span className="text-center text-[10px] font-medium tracking-[0.12em] text-white/45 uppercase">
+                  <span className="text-center text-[10px] font-medium tracking-[0.12em] text-muted uppercase">
                     {logoAlt}
                   </span>
                 </div>

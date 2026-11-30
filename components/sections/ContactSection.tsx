@@ -30,10 +30,10 @@ const initialForm = {
 };
 
 const inputClass =
-  "w-full rounded-lg border border-white/10 bg-[#080809] py-4 pl-12 pr-4 text-sm text-white outline-none placeholder:text-white/35 transition-all duration-300 focus:border-primary focus:shadow-[0_0_15px_#ff000015]";
+  "w-full rounded-lg border border-line bg-surface py-4 pl-12 pr-4 text-sm text-ink outline-none placeholder:text-muted transition-all duration-300 focus:border-primary focus:shadow-[0_0_15px_#ff000015]";
 
 const labelClass =
-  "mb-2 block text-sm font-medium text-white/80";
+  "mb-2 block text-sm font-medium text-muted";
 
 const fieldIcons = { Mail, MessageSquare, Phone, UserRound };
 
@@ -162,7 +162,7 @@ export default function ContactSection() {
     <section
       id="contact"
       aria-labelledby="contact-title"
-      className="relative isolate overflow-hidden bg-dark py-16 text-white lg:py-18"
+      className="relative isolate overflow-hidden bg-surface py-16 text-ink lg:py-18"
     >
       <CircuitBackground />
 
@@ -197,14 +197,14 @@ export default function ContactSection() {
           >
             <span className="block">{title1}</span>
 
-            <span className="mt-1 block bg-linear-to-b from-[#ff4040] to-[#b90000] bg-clip-text text-transparent">
+            <span className="mt-1 block bg-linear-to-b from-primary to-[#b90000] bg-clip-text text-transparent">
               {title2}
             </span>
           </SectionHeader>
 
           <div className="my-6 h-px max-w-[400px] bg-linear-to-r from-primary to-transparent" />
 
-          <p className="max-w-[500px] text-base leading-relaxed text-white/65">
+          <p className="max-w-[500px] text-base leading-relaxed text-muted">
             {description}
           </p>
 
@@ -235,12 +235,12 @@ export default function ContactSection() {
                     {item.href ? (
                       <a
                         href={item.href}
-                        className="mt-1 block break-all text-sm text-white/60 transition-colors hover:text-primary"
+                        className="mt-1 block break-all text-sm text-muted transition-colors hover:text-primary"
                       >
                         {item.value}
                       </a>
                     ) : (
-                      <p className="mt-1 text-sm whitespace-pre-line text-white/60">
+                      <p className="mt-1 text-sm whitespace-pre-line text-muted">
                         {item.value}
                       </p>
                     )}
@@ -262,7 +262,7 @@ export default function ContactSection() {
             duration: reduceMotion ? 0 : 0.9,
             ease: EASE,
           }}
-          className="relative isolate overflow-hidden rounded-xl border border-primary/40 bg-linear-to-br from-[#171719] via-[#101012] to-[#080809] p-6 shadow-[0_0_35px_#ff000010] sm:p-8 lg:p-10"
+          className="relative isolate overflow-hidden rounded-xl border border-primary/40 bg-linear-to-br from-surface via-surface to-panel p-6 shadow-[0_0_35px_#ff000010] sm:p-8 lg:p-10"
         >
           {/* Top Glowing Border */}
           <span
@@ -291,7 +291,7 @@ export default function ContactSection() {
               />
             </div>
 
-            <p className="mt-3 text-sm leading-relaxed text-white/60">
+            <p className="mt-3 text-sm leading-relaxed text-muted">
               {form.description}
             </p>
 
@@ -343,7 +343,7 @@ export default function ContactSection() {
                           size={18}
                           strokeWidth={1.6}
                           aria-hidden="true"
-                          className={`pointer-events-none absolute left-4 text-white/40 transition-colors group-focus-within:text-primary ${
+                          className={`pointer-events-none absolute left-4 text-muted transition-colors group-focus-within:text-primary ${
                             multiline ? "top-4" : "top-1/2 -translate-y-1/2"
                           }`}
                         />
@@ -426,7 +426,7 @@ export default function ContactSection() {
               </p>
             )}
 
-            <p className="text-center text-xs text-white/45">
+            <p className="text-center text-xs text-muted">
               {form.privacyText}
             </p>
           </form>

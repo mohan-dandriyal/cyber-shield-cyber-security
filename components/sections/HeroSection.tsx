@@ -170,7 +170,7 @@ export default function HeroSection() {
         );
       }}
       onPointerLeave={resetMouse}
-      className="relative  isolate overflow-hidden bg-[#050505] text-white"
+      className="relative  isolate overflow-hidden bg-canvas text-ink"
     >
       {/* =====================================
           ANIMATED CYBERSECURITY BACKGROUND
@@ -184,13 +184,9 @@ export default function HeroSection() {
         <div
           className="absolute inset-0 opacity-[0.045]"
           style={{
-            backgroundImage: `
-              linear-gradient(#ff2020 1px, transparent 1px),
-              linear-gradient(90deg, #ff2020 1px, transparent 1px)
-            `,
             backgroundSize: "45px 45px",
-            maskImage:
-              "radial-gradient(ellipse at right, black, transparent 85%)",
+            // maskImage:
+            //   "radial-gradient(ellipse at right, black, transparent 85%)",
           }}
         />
 
@@ -324,7 +320,7 @@ export default function HeroSection() {
         )}
 
         {/* Left Content Readability Overlay */}
-        <div className="absolute inset-0 bg-linear-to-r from-[#050505]/90 via-[#050505]/30 to-transparent" />
+        <div className="absolute inset-0 bg-linear-to-r from-canvas/90 via-canvas/30 to-transparent" />
       </div>
 
       <Container className="relative grid items-center py-16 lg:min-h-[560px] lg:grid-cols-[0.85fr_1.15fr] lg:py-18">
@@ -342,28 +338,25 @@ export default function HeroSection() {
           {/* Security Tagline */}
           <motion.div
             variants={contentVariants}
-            className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-primary/25 bg-primary/5 px-3.5 py-2"
+            className="mb-5 flex items-center gap-3"
           >
-            <span className="relative grid size-2 place-items-center">
-              {!reduceMotion && (
-                <motion.span
-                  animate={{
-                    scale: [1, 2.5, 1],
-                    opacity: [0.7, 0, 0.7],
-                  }}
-                  transition={{
-                    duration: 2.5,
-                    repeat: Infinity,
-                    ease: "easeOut",
-                  }}
-                  className="absolute inset-0 rounded-full bg-primary"
-                />
-              )}
-
-              <span className="relative size-2 rounded-full bg-primary shadow-[0_0_10px_#ff0000]" />
+            <span
+              aria-hidden="true"
+              className="relative h-0.5 w-10 shrink-0 overflow-hidden bg-primary/40"
+            >
+              <motion.span
+                className="absolute inset-y-0 left-0 w-1/2 bg-[#ff4545]"
+                initial={reduceMotion ? false : { x: "-100%" }}
+                animate={{ x: reduceMotion ? "100%" : "200%" }}
+                transition={{
+                  duration: reduceMotion ? 0 : 2,
+                  repeat: reduceMotion ? 0 : Infinity,
+                  repeatDelay: 0.35,
+                  ease: "linear",
+                }}
+              />
             </span>
-
-            <span className="text-[10px] font-semibold tracking-[0.16em] text-white/80 uppercase sm:text-xs">
+            <span className="text-xs font-semibold tracking-[0.18em] text-primary uppercase sm:text-sm">
               {subtitle}
             </span>
           </motion.div>
@@ -371,7 +364,7 @@ export default function HeroSection() {
           {/* Animated Heading */}
           <SectionHeader as="h1"
             id="hero-title"
-            className="leading-[0.98] tracking-[-0.025em] text-white"
+            className="leading-[0.98] tracking-[-0.025em] text-ink"
           >
             {/* First Heading Line */}
             <span className="block overflow-hidden pb-1">
@@ -381,7 +374,7 @@ export default function HeroSection() {
               >
                 {titleWords.join(" ")}{" "}
 
-                <span className="text-[#ff1515]">
+                <span className="text-primary">
                   {highlightedWord}
                 </span>
               </motion.span>
@@ -393,7 +386,7 @@ export default function HeroSection() {
                 variants={headingVariants}
                 className="relative block"
               >
-                <span className="relative z-10 bg-linear-to-b from-[#ff4545] via-[#ed1111] to-[#a50000] bg-clip-text text-transparent">
+                <span className="relative z-10 bg-linear-to-b from-primary via-primary to-[#a50000] bg-clip-text text-transparent">
                   {title2}
                 </span>
               </motion.span>
@@ -431,7 +424,7 @@ export default function HeroSection() {
           {/* Description */}
           <motion.p
             variants={contentVariants}
-            className="mt-5 max-w-[460px] text-sm leading-[1.85] text-white/75 sm:text-base"
+            className="mt-5 max-w-[460px] text-sm leading-[1.85] text-muted sm:text-base"
           >
             {description}
           </motion.p>
@@ -460,10 +453,10 @@ export default function HeroSection() {
                     duration: 0.3,
                     ease: EASE,
                   }}
-                  className={`group relative inline-flex min-h-[50px] items-center justify-center gap-2.5 overflow-hidden rounded-md border px-5 py-3 text-sm font-semibold text-white transition-[background-color,border-color,box-shadow] duration-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:px-7 ${
+                  className={`group relative inline-flex min-h-[50px] items-center justify-center gap-2.5 overflow-hidden rounded-md border px-5 py-3 text-sm font-semibold transition-[background-color,border-color,box-shadow] duration-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:px-7 ${
                     variant === "primary"
-                      ? "border-[#e50914]/60 bg-linear-to-b from-[#ed1111] to-[#990000] shadow-[0_5px_20px_#ff000020] hover:shadow-[0_0_30px_#ff000050]"
-                      : "border-white/20 bg-[#0c0c0e]/80 hover:border-[#ff2020] hover:bg-[#ff000010]"
+                      ? "border-[#e50914]/60 text-white bg-linear-to-b from-[#ed1111] to-[#990000] shadow-[0_5px_20px_#ff000020] hover:shadow-[0_0_30px_#ff000050]"
+                      : "border-line bg-surface/80 text-ink hover:border-[#ff2020] hover:bg-[#ff000010]"
                   }`}
                 >
                   {/* Button Shine */}
@@ -688,15 +681,9 @@ export default function HeroSection() {
             </motion.div>
           </div>
 
-          {/* Image Blending */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 hidden bg-linear-to-r from-[#050505] via-transparent to-transparent lg:block"
-          />
-
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-linear-to-t from-[#050505] to-transparent"
+            className="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-linear-to-t from-canvas to-transparent"
           />
 
           

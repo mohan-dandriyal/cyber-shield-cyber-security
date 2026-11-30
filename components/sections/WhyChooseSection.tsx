@@ -101,18 +101,18 @@ export default function WhatWeDoSection() {
         key={feature.id}
         custom={isLeft ? -1 : 1}
         variants={featureVariants}
-        className="group relative flex w-full flex-col items-center"
+        className="group relative grid w-full grid-cols-[auto_minmax(0,1fr)] grid-rows-[auto_auto] items-center gap-x-4 gap-y-1 rounded-xl border border-primary/30 bg-linear-to-r from-tint via-surface to-panel p-4 lg:flex lg:flex-col lg:gap-0 lg:rounded-none lg:border-0 lg:bg-none lg:p-0"
       >
         {/* Feature Pill */}
         <div
-          className={`relative flex min-h-[72px] w-full items-center rounded-full border border-[#b90000] bg-linear-to-r from-[#99000b] via-[#650006] to-[#250003] p-1.5 shadow-[0_0_20px_#ff000010] transition-[border-color,box-shadow] duration-500 hover:border-[#ff3030] hover:shadow-[0_0_25px_#ff000035] ${
+          className={`contents lg:relative lg:flex lg:min-h-[72px] lg:w-full lg:items-center lg:rounded-full lg:border lg:border-[#b90000] lg:bg-linear-to-r lg:from-tint lg:via-surface lg:to-panel lg:p-1.5 lg:shadow-[0_0_20px_#ff000010] lg:transition-[border-color,box-shadow] lg:duration-500 lg:hover:border-[#ff3030] lg:hover:shadow-[0_0_25px_#ff000035] ${
             isLeft
-              ? "flex-row"
-              : "flex-row-reverse"
+              ? "lg:flex-row"
+              : "lg:flex-row-reverse"
           }`}
         >
           {/* Feature Title */}
-          <h3 className="flex-1 px-3 text-center font-heading text-base leading-tight font-bold tracking-wide text-white uppercase lg:text-lg">
+          <h3 className="col-start-2 row-start-1 self-end font-heading text-base leading-tight font-bold tracking-wide text-ink uppercase lg:flex-1 lg:self-auto lg:px-3 lg:text-center lg:text-lg">
             {feature.title}
           </h3>
 
@@ -127,7 +127,7 @@ export default function WhatWeDoSection() {
               duration: 0.35,
               ease: EASE,
             }}
-            className="relative grid size-[60px] shrink-0 place-items-center rounded-full border-2 border-[#ff3030]/70 bg-linear-to-br from-[#26090b] to-[#080809] shadow-[0_0_15px_#ff000025]"
+            className="relative col-start-1 row-span-2 row-start-1 grid size-12 shrink-0 place-items-center rounded-full border-2 border-[#ff3030]/70 bg-linear-to-br from-tint to-panel shadow-[0_0_15px_#ff000025] lg:size-[60px]"
           >
             <span
               aria-hidden="true"
@@ -136,7 +136,7 @@ export default function WhatWeDoSection() {
 
             <Icon
               aria-hidden="true"
-              className="relative z-10 size-6 text-[#ff4040] transition-transform duration-500 group-hover:scale-110"
+              className="relative z-10 size-6 text-primary transition-transform duration-500 group-hover:scale-110"
             />
           </motion.div>
 
@@ -150,7 +150,7 @@ export default function WhatWeDoSection() {
         </div>
 
         {/* Description */}
-        <p className="mx-auto mt-4 max-w-[290px] px-3 text-center text-sm leading-relaxed text-white/65">
+        <p className="col-start-2 row-start-2 self-start text-sm leading-relaxed text-muted lg:mx-auto lg:mt-4 lg:max-w-[290px] lg:self-auto lg:px-3 lg:text-center">
           {feature.description}
         </p>
       </motion.article>
@@ -161,7 +161,7 @@ export default function WhatWeDoSection() {
     <section
       id="why-choose-us"
       aria-labelledby="why-choose-title"
-      className="relative isolate overflow-hidden bg-dark py-16 text-white lg:py-18"
+      className="relative isolate overflow-hidden bg-canvas py-16 text-ink lg:py-18"
     >
       {/* Background Glow */}
       <div
@@ -207,7 +207,7 @@ export default function WhatWeDoSection() {
           }}
           className="mx-auto mb-12 max-w-[800px] text-center lg:mb-16"
         >
-          <p className="mb-4 text-xs font-semibold tracking-[0.18em] text-[#ff3030] uppercase sm:text-sm">
+          <p className="mb-4 text-xs font-semibold tracking-[0.18em] text-primary uppercase sm:text-sm">
             {subtitle}
           </p>
 
@@ -222,7 +222,7 @@ export default function WhatWeDoSection() {
               className="leading-none"
             >
               {title1} {title2}{" "}
-              <span className="text-[#ff2020]">
+              <span className="text-primary">
                 {title3}
               </span>
             </SectionHeader>
@@ -233,7 +233,7 @@ export default function WhatWeDoSection() {
             />
           </div>
 
-          <p className="mx-auto mt-5 max-w-[580px] text-sm leading-relaxed text-white/70 sm:text-base">
+          <p className="mx-auto mt-5 max-w-[580px] text-sm leading-relaxed text-muted sm:text-base">
             {description}
           </p>
         </motion.div>
@@ -383,7 +383,7 @@ export default function WhatWeDoSection() {
             />
 
             {/* Main Circular Frame */}
-            <div className="absolute inset-[11%] overflow-hidden rounded-full border-2 border-[#b90000] bg-linear-to-br from-[#250507] via-[#100709] to-black shadow-[0_0_35px_#ff000020,inset_0_0_35px_#ff000015]">
+            <div className="absolute inset-[11%] overflow-hidden rounded-full border-2 border-[#b90000] bg-linear-to-br from-tint via-surface to-panel shadow-[0_0_35px_#ff000020,inset_0_0_35px_#ff000015]">
 
               {/* Central Shield Image */}
               <motion.div

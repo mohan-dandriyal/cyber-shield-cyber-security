@@ -226,7 +226,7 @@ export default function AboutSection() {
       ref={sectionRef}
       id="about"
       aria-labelledby="about-title"
-      className="relative isolate overflow-hidden bg-dark py-16 text-white lg:py-18"
+      className="relative isolate overflow-hidden bg-canvas py-16 text-ink lg:py-18"
     >
       {/* =====================================
           ANIMATED SECTION BACKGROUND
@@ -487,7 +487,7 @@ export default function AboutSection() {
                 MAIN IMAGE
             ====================================== */}
 
-            <div className="group relative aspect-[5/4] overflow-hidden rounded-xl border border-primary/40 bg-[#101012] shadow-[0_15px_50px_#0008,0_0_35px_#ff000015]">
+            <div className="group relative aspect-[5/4] overflow-hidden rounded-xl border border-primary/40 bg-surface shadow-[0_15px_50px_#0008,0_0_35px_#ff000015]">
 
               <Image
                 src={imageMain}
@@ -601,7 +601,7 @@ export default function AboutSection() {
                   : 0,
                 ease: "easeInOut",
               }}
-              className="absolute -right-8 -bottom-12 z-10 aspect-[5/3] w-[48%] rounded-xl border border-primary/70 bg-[#101012] p-1.5 shadow-[0_15px_40px_#000b,0_0_25px_#ff000025] sm:-right-12 sm:-bottom-16"
+              className="absolute -right-8 -bottom-12 z-10 aspect-[5/3] w-[48%] rounded-xl border border-primary/70 bg-surface p-1.5 shadow-[0_15px_40px_#000b,0_0_25px_#ff000025] sm:-right-12 sm:-bottom-16"
             >
               {/* Secondary Image */}
               <div className="group relative h-full w-full overflow-hidden rounded-lg">
@@ -748,7 +748,7 @@ export default function AboutSection() {
               )}
             </span>
 
-            <span className="text-xs font-semibold tracking-[0.18em] text-[#ff4545] uppercase sm:text-sm">
+            <span className="text-xs font-semibold tracking-[0.18em] text-primary uppercase sm:text-sm">
               {subtitle}
             </span>
           </motion.div>
@@ -759,11 +759,11 @@ export default function AboutSection() {
             variants={contentVariants}
             className="leading-[1.05] tracking-[-0.025em]"
           >
-            <span className="block text-white">
+            <span className="block text-ink">
               {title1}
             </span>
 
-            <span className="mt-1 block bg-linear-to-b from-[#ff4545] via-[#ff1515] to-[#b90000] bg-clip-text text-transparent">
+            <span className="mt-1 block bg-linear-to-b from-primary via-primary to-[#b90000] bg-clip-text text-transparent">
               {title2}
             </span>
           </SectionHeader>
@@ -801,7 +801,7 @@ export default function AboutSection() {
           {/* Dynamic Description */}
           <motion.div
             variants={contentVariants}
-            className="space-y-4 text-sm leading-[1.9] text-white/70 sm:text-base"
+            className="space-y-4 text-sm leading-[1.9] text-muted sm:text-base"
           >
             <p>{description1}</p>
 
@@ -814,7 +814,7 @@ export default function AboutSection() {
 
           <motion.div
             variants={containerVariants}
-            className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:mt-10 lg:gap-4"
+            className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3 lg:mt-10 lg:gap-4"
           >
             {stats.map((stat, index) => {
               const Icon =
@@ -836,7 +836,7 @@ export default function AboutSection() {
                     duration: 0.35,
                     ease: EASE,
                   }}
-                  className="group relative isolate flex min-w-0 flex-col items-center overflow-hidden rounded-xl border border-primary/20 bg-linear-to-br from-[#1c1014] via-[#101012] to-[#080809] px-3 py-6 text-center shadow-[0_8px_25px_#0003] transition-[border-color,box-shadow] duration-500 hover:border-primary/80 hover:shadow-[0_0_25px_#ff000020]"
+                  className="group relative isolate flex min-w-0 items-center gap-4 overflow-hidden rounded-xl border border-primary/20 bg-linear-to-br from-surface via-surface to-panel px-4 py-4 text-left shadow-[0_8px_25px_#32141d12] transition-[border-color,box-shadow] duration-500 hover:border-primary/80 hover:shadow-[0_0_25px_#ff000020] sm:flex-col sm:px-3 sm:py-6 sm:text-center"
                 >
                   {/* Card Background Glow */}
                   <div
@@ -905,7 +905,7 @@ export default function AboutSection() {
                       STATISTICS ICON
                   ================================== */}
 
-                  <div className="relative mb-4 grid size-14 place-items-center">
+                  <div className="relative grid size-14 shrink-0 place-items-center">
 
                     {/* Rotating Icon Ring */}
                     <motion.div
@@ -931,32 +931,26 @@ export default function AboutSection() {
                     <div className="relative grid size-11 place-items-center rounded-lg border border-primary/25 bg-primary/10 transition-all duration-500 group-hover:border-primary/60 group-hover:bg-primary/20 group-hover:shadow-[0_0_15px_#ff000030]">
                       <Icon
                         aria-hidden="true"
-                        className="size-5 text-[#ff4545] motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-110"
+                        className="size-5 text-primary motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-110"
                       />
                     </div>
                   </div>
 
-                  {/* Animated Stat Number */}
-                  <div className="font-heading text-[clamp(1.8rem,3vw,2.5rem)] leading-none font-bold whitespace-nowrap text-white tabular-nums">
-                    <AnimatedCounter
-                      value={stat.number}
+                  <div className="flex min-w-0 flex-col items-start sm:items-center">
+                    <div className="font-heading text-[clamp(1.8rem,3vw,2.5rem)] leading-none font-bold whitespace-nowrap text-ink tabular-nums">
+                      <AnimatedCounter value={stat.number} />
+                      <span className="text-primary">{stat.suffix}</span>
+                    </div>
+
+                    <span
+                      aria-hidden="true"
+                      className="mt-2 h-px w-8 bg-linear-to-r from-transparent via-primary to-transparent transition-[width] duration-500 group-hover:w-14 sm:mt-3"
                     />
 
-                    <span className="text-[#ff3030]">
-                      {stat.suffix}
-                    </span>
+                    <p className="mt-2 text-xs leading-relaxed text-muted sm:mt-3">
+                      {stat.text}
+                    </p>
                   </div>
-
-                  {/* Small Red Divider */}
-                  <span
-                    aria-hidden="true"
-                    className="mt-3 h-px w-8 bg-linear-to-r from-transparent via-primary to-transparent transition-[width] duration-500 group-hover:w-14"
-                  />
-
-                  {/* Stat Label */}
-                  <p className="mt-3 text-xs leading-relaxed text-white/65">
-                    {stat.text}
-                  </p>
 
                   {/* Bottom Corner */}
                   <span
