@@ -202,7 +202,7 @@ export default function ContactSection() {
             </span>
           </SectionHeader>
 
-          <div className="my-6 h-px max-w-[400px] bg-linear-to-r from-primary to-transparent" />
+          <div className="my-4 h-px max-w-[400px] sm:my-6 bg-linear-to-r from-primary to-transparent" />
 
           <p className="max-w-[500px] text-base leading-relaxed text-muted">
             {description}

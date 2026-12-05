@@ -117,6 +117,7 @@ export default function aFooter() {
         tagline,
         labels,
         copyrightText,
+        copyrightLink,
         description,
         socialLinks,
         quickLinks,
@@ -828,7 +829,10 @@ export default function aFooter() {
 
                     {/* Copyright Text */}
                     <p className="text-center text-xs leading-relaxed text-muted sm:text-left sm:text-sm">
-                        {copyrightText}
+                        {copyrightText}{" "}
+                        <a className="underline underline-offset-2 hover:text-primary" href={copyrightLink.href}>
+                            {copyrightLink.label}
+                        </a>
                     </p>
 
                     {/* Back To Top Button */}

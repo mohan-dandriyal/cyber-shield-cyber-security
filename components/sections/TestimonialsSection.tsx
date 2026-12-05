@@ -39,7 +39,7 @@ export default function TestimonialsSection() {
             duration: reduceMotion ? 0 : 0.8,
             ease: EASE,
           }}
-          className="mx-auto mb-10 max-w-[800px] text-center"
+          className="mx-auto mb-5 max-w-[800px] sm:mb-10 text-center"
         >
           <p className="mb-4 text-xs font-semibold tracking-[0.22em] text-primary uppercase">
             {subtitle}
@@ -55,7 +55,7 @@ export default function TestimonialsSection() {
 
           <div className="mx-auto mt-4 h-0.5 w-20 bg-linear-to-r from-transparent via-primary to-transparent" />
 
-          <p className="mx-auto mt-5 max-w-[600px] text-sm leading-relaxed text-muted sm:text-base">
+          <p className="mx-auto mt-3 max-w-[600px] sm:mt-5 text-sm leading-relaxed text-muted sm:text-base">
             {description}
           </p>
         </motion.div>

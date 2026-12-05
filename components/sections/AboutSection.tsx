@@ -771,7 +771,7 @@ export default function AboutSection() {
           {/* Animated Heading Divider */}
           <motion.div
             variants={contentVariants}
-            className="relative my-6 h-px w-full max-w-[420px] bg-linear-to-r from-primary via-primary/30 to-transparent"
+            className="relative my-4 h-px sm:my-6 w-full max-w-[420px] bg-linear-to-r from-primary via-primary/30 to-transparent"
           >
             <span
               aria-hidden="true"

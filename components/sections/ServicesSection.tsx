@@ -718,7 +718,7 @@ export default function ServicesSection() {
             once: true,
             amount: 0.25,
           }}
-          className="mx-auto mb-12 max-w-[850px] text-center lg:mb-16"
+          className="mx-auto mb-6 max-w-[850px] sm:mb-12 text-center lg:mb-16"
         >
           {/* Section Tagline */}
           <motion.div
@@ -787,7 +787,7 @@ export default function ServicesSection() {
           {/* Section Description */}
           <motion.p
             variants={headingVariants}
-            className="mx-auto mt-4 max-w-[650px] text-sm leading-relaxed text-muted sm:text-base"
+            className="mx-auto mt-3 max-w-[650px] sm:mt-4 text-sm leading-relaxed text-muted sm:text-base"
           >
             {description}
           </motion.p>

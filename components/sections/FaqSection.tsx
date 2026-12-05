@@ -99,7 +99,7 @@ export default function FaqSection() {
             duration: reduceMotion ? 0 : 0.85,
             ease: EASE,
           }}
-          className="mx-auto mb-10 max-w-[850px] text-center lg:mb-14"
+          className="mx-auto mb-6 max-w-[850px] sm:mb-10 text-center lg:mb-14"
         >
           {/* Subtitle */}
           <p className="mb-4 text-xs font-semibold tracking-[0.2em] text-primary uppercase sm:text-sm">
@@ -135,7 +135,7 @@ export default function FaqSection() {
             className="mx-auto mt-4 h-0.5 w-16 bg-primary shadow-[0_0_12px_#ff000050]"
           />
 
-          <p className="mx-auto mt-5 max-w-[650px] text-sm leading-relaxed text-muted sm:text-base">
+          <p className="mx-auto mt-3 max-w-[650px] sm:mt-5 text-sm leading-relaxed text-muted sm:text-base">
             {description}
           </p>
         </motion.div>

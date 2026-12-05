@@ -404,7 +404,7 @@ export default function HeroSection() {
               delay: reduceMotion ? 0 : 0.5,
               ease: EASE,
             }}
-            className="relative mt-5 h-px w-full max-w-[420px] origin-left overflow-hidden bg-linear-to-r from-primary/70 via-white/20 to-transparent"
+            className="relative mt-3 h-px sm:mt-5 w-full max-w-[420px] origin-left overflow-hidden bg-linear-to-r from-primary/70 via-white/20 to-transparent"
           >
             {!reduceMotion && (
               <motion.span
@@ -424,7 +424,7 @@ export default function HeroSection() {
           {/* Description */}
           <motion.p
             variants={contentVariants}
-            className="mt-5 max-w-[460px] text-sm leading-[1.85] text-muted sm:text-base"
+            className="mt-3 max-w-[460px] sm:mt-5 text-sm leading-[1.85] text-muted sm:text-base"
           >
             {description}
           </motion.p>

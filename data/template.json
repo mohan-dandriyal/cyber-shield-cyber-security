@@ -18,7 +18,11 @@
         "contact": "Contact Us",
         "backToTop": "Back to top"
       },
-      "copyrightText": "Copyright © 2026 CyberShield. All rights reserved. Powered by Lestow",
+      "copyrightText": "Copyright © 2026 CyberShield. All rights reserved. Powered by",
+      "copyrightLink": {
+        "label": "Lestow",
+        "href": "https://lestow.com/"
+      },
       "description": "Protecting businesses, securing digital assets, and building a safer digital future through advanced cybersecurity solutions.",
       "socialLinks": [
         {

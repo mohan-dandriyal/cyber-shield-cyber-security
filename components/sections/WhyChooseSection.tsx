@@ -205,7 +205,7 @@ export default function WhatWeDoSection() {
             duration: reduceMotion ? 0 : 0.8,
             ease: EASE,
           }}
-          className="mx-auto mb-12 max-w-[800px] text-center lg:mb-16"
+          className="mx-auto mb-6 max-w-[800px] sm:mb-12 text-center lg:mb-16"
         >
           <p className="mb-4 text-xs font-semibold tracking-[0.18em] text-primary uppercase sm:text-sm">
             {subtitle}
@@ -233,7 +233,7 @@ export default function WhatWeDoSection() {
             />
           </div>
 
-          <p className="mx-auto mt-5 max-w-[580px] text-sm leading-relaxed text-muted sm:text-base">
+          <p className="mx-auto mt-3 max-w-[580px] sm:mt-5 text-sm leading-relaxed text-muted sm:text-base">
             {description}
           </p>
         </motion.div>

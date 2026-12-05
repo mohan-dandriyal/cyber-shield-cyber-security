@@ -51,7 +51,7 @@ export default function TestimonialCarousel() {
               }
         }
         breakpoints={{
-          640: {
+          768: {
             slidesPerView: 1.5,
             spaceBetween: 20,
           },
@@ -64,12 +64,12 @@ export default function TestimonialCarousel() {
             spaceBetween: 32,
           },
         }}
-        className="premium-testimonial-slider !overflow-hidden !py-10"
+        className="premium-testimonial-slider !overflow-hidden !pt-4 !pb-10 sm:!pt-10"
       >
         {testimonials.map((client) => (
           <SwiperSlide
             key={client.id}
-            className="!h-auto"
+            className="!h-auto px-1 md:px-0"
           >
             {({ isActive }) => (
               <article
